@@ -11,20 +11,14 @@
             "id": "info.description",
             "is": "Sharpee tutorial step 1 — the story header, one room, and scenery you can examine."
           }
-        ]
-      },
-      "id": "cgh170st",
-      "type": "opening"
-    },
-    {
-      "assertions": {
+        ],
         "contains": [
           "Zoo Entrance",
           "Your family piles out of the car, buzzing with excitement — a whole day at the zoo! You st"
         ]
       },
-      "id": "2r27t5ff",
-      "type": "boot"
+      "id": "cgh170st",
+      "type": "opening"
     },
     {
       "assertions": {
