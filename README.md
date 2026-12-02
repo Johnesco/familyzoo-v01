@@ -9,6 +9,7 @@ Step 1 of sixteen in the [Family Zoo](https://github.com/Johnesco/familyzoo) tut
 - The `story` header — `title`, `authors`, `id`, `description`
 - `create the <Room>` with `a room` and an indented description
 - `scenery` for things that belong to the room and cannot be taken
+- `a thing, singular` — every thing says whether its name is one or many, so EXAMINE BOOTHS still finds the ticket booth
 - `in the <Room>` to place a thing
 - `before the game starts` naming who the player is
 
